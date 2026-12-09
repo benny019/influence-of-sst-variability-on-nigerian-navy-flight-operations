@@ -1,0 +1,64 @@
+station,year,year_as_printed,month,day,date,aircraft,detail,cancellation_cause,cause_category,include_in_2006_2025,data_quality_flag,analyst_note
+NAB Ojo,2005,2005 – Total Flight 156,Jan,8,1/8/2005,AB  206,Sortie,Poor Visibility,Ambiguous visibility,No,AIRCRAFT LABEL: double space as printed; OUTSIDE 2006–2025 WINDOW,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2005,2005 – Total Flight 156,Sept,16,9/16/2005,AB 205,Surveillance,Poor Visibility,Ambiguous visibility,No,OUTSIDE 2006–2025 WINDOW,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2005,2005 – Total Flight 156,Jun,7,6/7/2005,NN 211,Patrol,TSRA,SST-relevant,No,OUTSIDE 2006–2025 WINDOW,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2005,2005 – Total Flight 156,April,19,4/19/2005,NN 211,Vector Ship & Land,TSRA,SST-relevant,No,OUTSIDE 2006–2025 WINDOW,"Omitted from first transcription; restored from Word table (NAB Ojo 2005, 4th row)"
+NAB Ojo,2005,2005 – Total Flight 156,Jan,7,1/7/2005,NN Rescue 1,VIP Lift,Bird Strike,Non-weather,No,CAUSE LABEL NORMALIZED; OUTSIDE 2006–2025 WINDOW,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2005,2005 – Total Flight 156,Feb,11,2/11/2005,NN Rescue 1,VIP Lift,Dust Haze,Harmattan dust haze,No,OUTSIDE 2006–2025 WINDOW,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2006,2006 – Total Flight 101,Jan,5,1/5/2006,AB 206,Deployment,Dust Haze,Harmattan dust haze,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2006,2006 – Total Flight 101,Mar,9,3/9/2006,NN 211,Surveillance,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2006,2006 – Total Flight 101,Jun,31,,NN 231,Formation Flight,SNAG,Non-weather,Yes,INVALID CALENDAR DATE,Updated to match revised document (flight_operations_cancellation.docx): aircraft changed NN 211 -> NN 231; verify against primary operational log
+NAB Ojo,2006,2006 – Total Flight 101,Oct,29,10/29/2006,AB 206,VIP Lift,TSRA,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2007,2007 – Total Flight 86,Jan,3,1/3/2007,NN Rescue 1,Surveillance,Poor Visibility,Ambiguous visibility,Yes,CAUSE LABEL NORMALIZED,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2007,2007 – Total Flight 86,Mar,8,3/8/2007,NN 211,Patrol,Bird Strike,Non-weather,Yes,OK,Updated to match revised document (flight_operations_cancellation.docx): date changed Mar 3 -> Mar 8; verify against primary operational log
+NAB Ojo,2007,2007 – Total Flight 86,Apr,4,4/4/2007,NN 231,Sortie,Fuel Leakage,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2007,2007 – Total Flight 86,Apr,12,4/12/2007,NN 211,Sortie,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2007,2007 – Total Flight 86,Apr,18,4/18/2007,NN 211,Sortie,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2008,2008 – Total Flight 86,Feb,12,2/12/2008,NN 211,Patrol,Poor Visibility,Ambiguous visibility,Yes,OK,Updated to match revised document (flight_operations_cancellation.docx): cause changed TSRA -> Poor Visibility; verify against primary operational log
+NAB Ojo,2008,2008 – Total Flight 86,Jun,20,6/20/2008,NN 211,Surveillance,TSRA,SST-relevant,Yes,OK,Updated to match revised document (flight_operations_cancellation.docx): cause changed Poor Visibility -> TSRA; verify against primary operational log
+NAB Ojo,2008,2008 – Total Flight 86,Jul,18,7/18/2008,NN 211,Surveillance,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2008,2008 – Total Flight 86,Oct,17,10/17/2008,NN Rescue 1,VIP Lift,Stormy Weather,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2008,2008 – Total Flight 86,Dec,10,12/10/2008,NN Rescue 1,Patrol,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2008,2008 – Total Flight 86,Dec,24,12/24/2008,NN 232,Patrol,Poor Visibility,Ambiguous visibility,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2009,2009 – Total Flight 96,Feb,2,2/2/2009,NN 211,Surveillance,Dust Haze,Harmattan dust haze,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2009,2009 – Total Flight 96,Mar,19,3/19/2009,NN Rescue 1,Patrol,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2009,2009 – Total Flight 96,Jul,11,7/11/2009,NN 211,Sortie,Flooded Runway,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2009,2009 – Total Flight 96,Dec,10,12/10/2009,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2010,2010 – Total Fight 111,Mar,3,3/3/2010,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2010,2010 – Total Fight 111,Mar,23,3/23/2010,NN Rescue 1,VIP Lift,Dust Haze,Harmattan dust haze,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2010,2010 – Total Fight 111,Jul,16,7/16/2010,NN 211,Patrol,TSRA,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2010,2010 – Total Fight 111,Sep,22,9/22/2010,NN 211,Recurrency Flight,TSRA,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2011,2011 – Total Flight 100,Jan,8,1/8/2011,NN 231,Patrol,Poor Visibility,Ambiguous visibility,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2011,2011 – Total Flight 100,Feb,16,2/16/2011,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2012,2012 – Total Flight 76,May,11,5/11/2012,NN Rescue,VIP Lift,SNAG,Non-weather,Yes,"AIRCRAFT LABEL: ""NN Rescue"" vs ""NN Rescue 1""",Transcribed from Word table; verify against primary operational log
+NAB Ojo,2013,2013 – Total Flight 108,May,29,5/29/2013,NN 211,VIP Lift,Stormy Weather,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2013,2013 – Total Flight 108,Jun,8,6/8/2013,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2013,2013 – Total Flight 108,Sep,29,9/29/2013,NN 211,Recurrency Flight,TSRA,SST-relevant,Yes,OK,Updated to match revised document (flight_operations_cancellation.docx): cause changed Storming Weather -> TSRA; verify against primary operational log
+NAB Ojo,2014,2014 – Total Flight 151,Apr,4,4/4/2014,NN 211,Patrol,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2014,2014 – Total Flight 151,May,24,5/24/2014,,Patrol,SNAG,Non-weather,Yes,MISSING AIRCRAFT,Updated to match revised document (flight_operations_cancellation.docx): cause changed Stormy Weather -> SNAG; verify against primary operational log
+NAB Ojo,2014,2014 – Total Flight 151,Jun,10,6/10/2014,,Sortie,Stormy Weather,SST-relevant,Yes,MISSING AIRCRAFT,Updated to match revised document (flight_operations_cancellation.docx): cause changed SNAG -> Stormy Weather; verify against primary operational log
+NAB Ojo,2015,2015 – Total Flight 180,Jan,7,1/7/2015,NN 232,Patrol,Poor Visibility,Ambiguous visibility,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2015,2015 – Total Flight 180,Jul,10,7/10/2015,NN Rescue 1,VIP Lift,TSRA,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2015,2015 – Total Flight 180,Sep,1,9/1/2015,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2016,2016 – Total Flight 200,Dec,26,12/26/2016,NN 232,Patrol,Poor Visibility,Ambiguous visibility,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2017,2017 – Total Flight 214,Feb,10,2/10/2017,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2017,2017 – Total Flight 214,Nov,2,11/2/2017,NN 211,Patrol,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2017,2017 – Total Flight 214,Dec,15,12/15/2017,"NN 232, NN 231, NN 211, NN Rescue 1",Formation Flight,Dust Haze,Harmattan dust haze,Yes,MULTI-AIRCRAFT ENTRY: count as one incident,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2018,2018 – Total flight 188,Sep,19,9/19/2018,NN 211,Patrol,Flooded Runway,SST-relevant,Yes,CAUSE LABEL NORMALIZED,Updated to match revised document (flight_operations_cancellation.docx): cause changed SNAG -> FLOODED RUN WAY (normalized to Flooded Runway); verify against primary operational log
+NAB Ojo,2018,2018 – Total flight 188,Sep,26,9/26/2018,NN 211,Vector ship and Land,Stormy Weather,SST-relevant,Yes,MISSION LABEL VARIANT,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2019,2019 – Total Flight 203,Oct,25,10/25/2019,NN Rescue 1,VIP Lift,TSRA,SST-relevant,Yes,OK,Updated to match revised document (flight_operations_cancellation.docx): cause changed SNAG -> TSRA; verify against primary operational log
+NAB Ojo,2020,2020 – Total Flight 132,Jan,16,1/16/2020,NN Rescue 1,VIP Lift,Dust Haze,Harmattan dust haze,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2020,2020 – Total Flight 132,Nov,9,11/9/2020,NN Rescue 1,VIP lift,SNAG,Non-weather,Yes,MISSION LABEL VARIANT,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2021,2021 – Total Flight 211,Jul,17,7/17/2021,NN 315 SP,VIP Lift,Flooded Runway,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2022,2022 – Total flight 184,Nov,11,11/11/2022,NN Rescue 1,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2023,2023 – Total Flight 237,Sep,19,9/19/2023,NN 211,Patrol,Stormy Weather,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2023,2023 – Total Flight 237,Nov,16,11/16/2023,NN 211,Patrol,SNAG,Non-weather,Yes,OK,Updated to match revised document (flight_operations_cancellation.docx): cause printed as SNAG (was Snag); verify against primary operational log
+NAB Ojo,2024,2024 – Total Flight 237,Jan,24,1/24/2024,NN 211,Patrol,Fuel Leakage,Non-weather,Yes,CAUSE LABEL NORMALIZED,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2024,2024 – Total Flight 237,Feb,2,2/2/2024,NN 211,Patrol,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2024,2024 – Total Flight 237,Mar,11,3/11/2024,NN 414,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2024,2024 – Total Flight 237,Nov,5,11/5/2024,NN 414,VIP Lift,Dust Haze,Harmattan dust haze,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2025,2025 -  Total Flight 287,Oct,31,10/31/2025,NN 414,VIP Lift,TSRA,SST-relevant,Yes,OK,Transcribed from Word table; verify against primary operational log
+NAB Ojo,2025,2025 -  Total Flight 287,Nov,12,11/12/2025,NN 414,VIP Lift,SNAG,Non-weather,Yes,OK,Transcribed from Word table; verify against primary operational log
+Naval Airbase Effurun,2024,2024 Total Flight 31,Jan,17,1/17/2024,NN211,Deployment,Dust Haze,Harmattan dust haze,Yes,INCIDENT PRINTED INSIDE YEAR HEADER CELL,Only incident listed for Effurun
+Naval Flying Unit Port Harcourt,2005,2005 Total Flight 12,Sep,15,9/15/2005,AB206,Deployment,Flooded Runway,SST-relevant,No,OUTSIDE 2006–2025 WINDOW,Outside study period
+Naval Flying Unit Port Harcourt,2007,2007 Total Flight 18,Aug,26,8/26/2007,AB205,Recky,Flooded Runway,SST-relevant,Yes,"MISSION LABEL: ""Recky"" as printed; PRINTED BENEATH A ""NIL"" YEAR HEADING",Source spells mission detail 'Recky'

@@ -1,0 +1,64 @@
+station,year,total_flights,status,header_as_printed,include_in_2006_2025
+NAB Ojo,2005,156,Reported; cross-check against summary source,2005 – Total Flight 156,No
+NAB Ojo,2006,101,Reported; cross-check against summary source,2006 – Total Flight 101,Yes
+NAB Ojo,2007,86,Identical to adjacent year (86); verify,2007 – Total Flight 86,Yes
+NAB Ojo,2008,86,Conflicts with summary document per Ch 3.3.1; reconcile; Identical to adjacent year (86); verify,2008 – Total Flight 86,Yes
+NAB Ojo,2009,96,Conflicts with summary document per Ch 3.3.1; reconcile,2009 – Total Flight 96,Yes
+NAB Ojo,2010,111,Conflicts with summary document per Ch 3.3.1; reconcile,2010 – Total Fight 111,Yes
+NAB Ojo,2011,100,Reported,2011 – Total Flight 100,Yes
+NAB Ojo,2012,76,Reported,2012 – Total Flight 76,Yes
+NAB Ojo,2013,108,Reported,2013 – Total Flight 108,Yes
+NAB Ojo,2014,151,Reported,2014 – Total Flight 151,Yes
+NAB Ojo,2015,180,Reported,2015 – Total Flight 180,Yes
+NAB Ojo,2016,200,Reported,2016 – Total Flight 200,Yes
+NAB Ojo,2017,214,Reported,2017 – Total Flight 214,Yes
+NAB Ojo,2018,188,Updated,2018 – Total flight 188,Yes
+NAB Ojo,2019,203,Updated: printed as 2003 in revised document; set to 203 (researcher instruction); verify against primary log,2019 – Total Flight 2003,Yes
+NAB Ojo,2020,132,Conflicts with summary document per Ch 3.3.1; reconcile,2020 – Total Flight 132,Yes
+NAB Ojo,2021,211,Updated,2021 – Total Flight 211,Yes
+NAB Ojo,2022,184,Reported,2022 – Total flight 184,Yes
+NAB Ojo,2023,237,Identical to adjacent year (237); verify,2023 – Total Flight 237,Yes
+NAB Ojo,2024,237,Conflicts with summary document per Ch 3.3.1; reconcile; Identical to adjacent year (237); verify,2024 – Total Flight 237,Yes
+NAB Ojo,2025,287,Conflicts with summary document per Ch 3.3.1; reconcile,2025 -  Total Flight 287,Yes
+Naval Airbase Effurun,2005,7,Reported,2005 Total Flight 7,No
+Naval Airbase Effurun,2006,6,Reported,2006 Total Flight 6,Yes
+Naval Airbase Effurun,2007,17,Reported,2007 Total Flight 17,Yes
+Naval Airbase Effurun,2008,9,Reported,2008 Total Flight 9,Yes
+Naval Airbase Effurun,2009,8,Reported,2009 Total Flight 8,Yes
+Naval Airbase Effurun,2010,13,Reported,2010 Total Flight 13,Yes
+Naval Airbase Effurun,2011,10,Reported,2011 Total Flight 10,Yes
+Naval Airbase Effurun,2012,7,Reported,2012 Total Flight 7,Yes
+Naval Airbase Effurun,2013,15,Reported,2013 Total Flight 15,Yes
+Naval Airbase Effurun,2014,10,Reported,2014 Total Flight 10,Yes
+Naval Airbase Effurun,2015,19,Reported,2015 Total Flight 19,Yes
+Naval Airbase Effurun,2016,13,Reported,2016 Total Flight 13,Yes
+Naval Airbase Effurun,2017,12,Reported,2017 Total Flight 12,Yes
+Naval Airbase Effurun,2018,14,Reported,2018 Total Flight 14,Yes
+Naval Airbase Effurun,2019,18,Reported,2019 Total Flight 18,Yes
+Naval Airbase Effurun,2020,18,Reported,2020 Total Flight 18,Yes
+Naval Airbase Effurun,2021,24,Reported,2021 Total Flight 24,Yes
+Naval Airbase Effurun,2022,20,Reported,2022 Total Flight 20,Yes
+Naval Airbase Effurun,2023,37,Reported,2023 Total Flight 37,Yes
+Naval Airbase Effurun,2024,31,Reported,2024 Total Flight 31,Yes
+Naval Airbase Effurun,2025,35,Reported,2025 Total Flight 35,Yes
+Naval Flying Unit Port Harcourt,2005,12,Reported,2005 Total Flight 12,No
+Naval Flying Unit Port Harcourt,2006,8,Reported,2006 Total Flight 8,Yes
+Naval Flying Unit Port Harcourt,2007,18,Reported,2007 Total Flight 18,Yes
+Naval Flying Unit Port Harcourt,2008,10,Reported,2008 Total Flight 10,Yes
+Naval Flying Unit Port Harcourt,2009,17,Reported,2009 Total Flight 17,Yes
+Naval Flying Unit Port Harcourt,2010,16,Reported,2010 Total Flight 16,Yes
+Naval Flying Unit Port Harcourt,2011,19,Reported,2011 Total Flight 19,Yes
+Naval Flying Unit Port Harcourt,2012,21,Reported,2012 Total Flight 21,Yes
+Naval Flying Unit Port Harcourt,2013,18,Reported,2013 Total Flight 18,Yes
+Naval Flying Unit Port Harcourt,2014,24,Reported,2014 Total Flight 24,Yes
+Naval Flying Unit Port Harcourt,2015,44,Reported,2015 Total Flight 44,Yes
+Naval Flying Unit Port Harcourt,2016,20,Reported,2016 Total Flight 20,Yes
+Naval Flying Unit Port Harcourt,2017,14,Reported,2017 Total Flight 14,Yes
+Naval Flying Unit Port Harcourt,2018,23,Reported,2018 Total Flight 23,Yes
+Naval Flying Unit Port Harcourt,2019,13,Reported,2019 Total Flight 13,Yes
+Naval Flying Unit Port Harcourt,2020,20,Reported,2020 Total Flight 20,Yes
+Naval Flying Unit Port Harcourt,2021,21,Reported,2021 Total Flight 21,Yes
+Naval Flying Unit Port Harcourt,2022,27,Reported,2022 Total Flight 27,Yes
+Naval Flying Unit Port Harcourt,2023,44,Reported,2023 Total Flight 44,Yes
+Naval Flying Unit Port Harcourt,2024,30,Reported,2024 Total Flight 30,Yes
+Naval Flying Unit Port Harcourt,2025,37,Reported,2025 Total Flight 37,Yes
